@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab11/lab11.vcxproj" Id="49f6e83a-3d50-4364-a853-3a7565d71f9e" />
+</Solution>

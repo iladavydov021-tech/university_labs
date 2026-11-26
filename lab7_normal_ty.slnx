@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab7_normal_ty/lab7_normal_ty.vcxproj" Id="d89a1d2a-3b71-4a90-8b7e-94458e2f455f" />
+</Solution>
